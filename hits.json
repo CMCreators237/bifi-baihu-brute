@@ -1,0 +1,466 @@
+{
+  "run_id": "bifi-20261231-1117",
+  "agent": "baihu",
+  "started_at": "2026-12-31T13:32:51.552Z",
+  "enumeration": [
+    {
+      "email": "kasey.seidon@fullcont.org",
+      "recover": {
+        "status": 403,
+        "hash": "e83dbabc5b3e8fd7",
+        "repeat_status": 403,
+        "repeat_hash": "3efd59b70915540b",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "031bc762ca28f9bf"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "kasey@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "8af39bfdcfa0dd3d",
+        "repeat_status": 403,
+        "repeat_hash": "594f4f25d8d96380",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "0330a7c5ae1dde41"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "kasey@bitfi.finance",
+      "recover": {
+        "status": 403,
+        "hash": "7dfc3efd6cdab94d",
+        "repeat_status": 403,
+        "repeat_hash": "0cbe1e8b6d229f31",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "8ff954374108df16"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "kasey.seidon@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "f4adeeb2981c802c",
+        "repeat_status": 403,
+        "repeat_hash": "6d2280ac8dd5ee16",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "5ef3ed13f4712f7d"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "admin@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "ca126aaeb828b1ab",
+        "repeat_status": 403,
+        "repeat_hash": "bac32ef46ff0880d",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "3b9ea8adf0857c9d"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "support@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "b329d5043d340ed9",
+        "repeat_status": 403,
+        "repeat_hash": "984f51c325be9db0",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "c49c050e19206ab9"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "contact@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "479e4e15767227b9",
+        "repeat_status": 403,
+        "repeat_hash": "45c14f332672225d",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "e63ef1c47205d0fe"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "info@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "46193d2633923c08",
+        "repeat_status": 403,
+        "repeat_hash": "4e68d9a5a6628abd",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "b751a569b33dfe77"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "hello@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "0869cc7a43878eff",
+        "repeat_status": 403,
+        "repeat_hash": "fd5ecf9add1aad73",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "d6534ed8a22264bf"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "security@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "9d21207bdaed09e1",
+        "repeat_status": 403,
+        "repeat_hash": "7d13fb66c66d9046",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "868553faba953d8f"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "billing@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "031f437077c4ba4b",
+        "repeat_status": 403,
+        "repeat_hash": "a53ca90a26ae9ddc",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "ae2683c731347b8e"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "ops@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "1085b0970867e819",
+        "repeat_status": 403,
+        "repeat_hash": "d4e3bcc88f5e3483",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "87e778df1e846ce0"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "founder@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "c8b8ef221a17dce5",
+        "repeat_status": 403,
+        "repeat_hash": "0409751cd35b7294",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "c2ad4bed9ac437c2"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "team@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "b2993cd859450c29",
+        "repeat_status": 403,
+        "repeat_hash": "cca49dd622e4f7ba",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "4b80eefb277305c4"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "admin@bitfi.finance",
+      "recover": {
+        "status": 403,
+        "hash": "edcf278cb09b0dbf",
+        "repeat_status": 403,
+        "repeat_hash": "fcf5cee5ad89a012",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "8934adfb03e147ca"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "support@bitfi.finance",
+      "recover": {
+        "status": 403,
+        "hash": "ad3cd8babeb942d2",
+        "repeat_status": 403,
+        "repeat_hash": "40eb3162baf92841",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "83273650aa2ba374"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "contact@bitfi.finance",
+      "recover": {
+        "status": 403,
+        "hash": "13a371daf3a6621b",
+        "repeat_status": 403,
+        "repeat_hash": "efc5fe9a9c753937",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "8a682c493ad4527c"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "info@bitfi.finance",
+      "recover": {
+        "status": 403,
+        "hash": "d00f9f71f3882101",
+        "repeat_status": 403,
+        "repeat_hash": "04606f44bb4cafdd",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "69c45c6847ebd131"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "hello@bitfi.finance",
+      "recover": {
+        "status": 403,
+        "hash": "e2930ac5bfcdf3f6",
+        "repeat_status": 403,
+        "repeat_hash": "ab50f0c2e7c5e57e",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "c023f8b941cc67f5"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "security@bitfi.finance",
+      "recover": {
+        "status": 403,
+        "hash": "3463c7ac468f47c0",
+        "repeat_status": 403,
+        "repeat_hash": "6191e1782e96f19a",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "749db0433f1a37e0"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "admin@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "b36aaa38e246a3e0",
+        "repeat_status": 403,
+        "repeat_hash": "950b17dda1446d43",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "f198567b64d8c9ef"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "dev@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "a382a9953a8567c6",
+        "repeat_status": 403,
+        "repeat_hash": "d496bc32cf8a7e3f",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "87c5542b83ce4baa"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "tech@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "b0e32845f965d461",
+        "repeat_status": 403,
+        "repeat_hash": "975c893ad84e7d35",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "5622f8340e8794d6"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "finance@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "400eff915034ca18",
+        "repeat_status": 403,
+        "repeat_hash": "750f2c18ef6ab0a9",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "e986b06234801e14"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "marketing@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "7750e4db63d2ac33",
+        "repeat_status": 403,
+        "repeat_hash": "102bf1adc484d6ba",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "2de1142db63efc28"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "careers@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "332c9a3c89c697f4",
+        "repeat_status": 403,
+        "repeat_hash": "cf71fe49d83bccb8",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "c05f2dfa087a05bf"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "press@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "4c946c484dca12ed",
+        "repeat_status": 403,
+        "repeat_hash": "3e99b0ce96fcc2c1",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "cc0aba399dcdc213"
+      },
+      "candidate_valid": true
+    },
+    {
+      "email": "legal@bitfifinance.com",
+      "recover": {
+        "status": 403,
+        "hash": "c0a6faddf361579a",
+        "repeat_status": 403,
+        "repeat_hash": "94baae59b374bdd2",
+        "repeat_match": false,
+        "diff_from_baseline": true
+      },
+      "otp": {
+        "status": 403,
+        "hash": "700f3db7c3f85a3f"
+      },
+      "candidate_valid": true
+    }
+  ],
+  "hits": [],
+  "stats": {
+    "attempts": 48976,
+    "http429": 0,
+    "http5xx": 0,
+    "errors": 86,
+    "rate_wait_ms": 0,
+    "totp_attempts": 0,
+    "otp_attempts": 0
+  },
+  "ended_at": "2026-12-31T14:32:51.596Z"
+}
